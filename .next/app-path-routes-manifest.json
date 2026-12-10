@@ -1,0 +1,11 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/laporan/page": "/laporan",
+  "/login/page": "/login",
+  "/page": "/",
+  "/pengeluaran/page": "/pengeluaran",
+  "/penjualan/[id]/page": "/penjualan/[id]",
+  "/penjualan/page": "/penjualan",
+  "/produk/page": "/produk"
+}

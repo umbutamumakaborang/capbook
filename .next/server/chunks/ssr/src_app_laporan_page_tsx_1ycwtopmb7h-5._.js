@@ -1,0 +1,3 @@
+module.exports=[51732,a=>{"use strict";let b=(0,a.i(11857).registerClientReference)(function(){throw Error("Attempted to call the default export of [project]/src/app/laporan/page.tsx from the server, but it's on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.")},"[project]/src/app/laporan/page.tsx","default");a.s(["default",0,b])},85211,a=>{"use strict";var b=a.i(51732);a.n(b)},36759,function(a){a.n(a.i(85211))}];
+
+//# sourceMappingURL=src_app_laporan_page_tsx_1ycwtopmb7h-5._.js.map

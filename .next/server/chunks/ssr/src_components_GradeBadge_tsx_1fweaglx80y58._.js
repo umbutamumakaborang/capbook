@@ -1,0 +1,3 @@
+module.exports=[66703,a=>{"use strict";var b=a.i(87924);let c={A:"bg-emerald-100 text-emerald-800 border-emerald-200",B:"bg-sky-100 text-sky-800 border-sky-200",C:"bg-amber-100 text-amber-800 border-amber-200",D:"bg-rose-100 text-rose-800 border-rose-200"};a.s(["f",0,function({grade:a}){return(0,b.jsxs)("span",{className:`inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold border ${c[a]}`,children:["Grade ",a]})}])}];
+
+//# sourceMappingURL=src_components_GradeBadge_tsx_1fweaglx80y58._.js.map

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/components/GradeBadge.tsx"],"sourcesContent":["import { Grade } from '@/types';\n\nconst GRADE_STYLES: Record<Grade, string> = {\n  A: 'bg-emerald-100 text-emerald-800 border-emerald-200',\n  B: 'bg-sky-100 text-sky-800 border-sky-200',\n  C: 'bg-amber-100 text-amber-800 border-amber-200',\n  D: 'bg-rose-100 text-rose-800 border-rose-200',\n};\n\nexport function GradeBadge({ grade }: { grade: Grade }) {\n  return (\n    <span\n      className={`inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold border ${GRADE_STYLES[grade]}`}\n    >\n      Grade {grade}\n    </span>\n  );\n}\n"],"names":["GRADE_STYLES","A","B","C","D","GradeBadge","grade","className"],"mappings":"iBAEA,IAAMA,EAAsC,CAC1CC,EAAG,qDACHC,EAAG,yCACHC,EAAG,+CACHC,EAAG,2CACL,aAEO,SAASC,AAAW,OAAEC,CAAK,CAAoB,EACpD,MACE,CAAA,EAAA,EAAA,IAAA,EAAC,OAAA,CACCC,UAAW,CAAC,iFAAiF,EAAEP,CAAY,CAACM,EAAM,CAAA,CAAE,WACrH,SACQA,IAGb"}},
+    {"offset": {"line": 0, "column": 441}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

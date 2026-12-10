@@ -1,0 +1,33 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/pengeluaran/layout,_N_T_/pengeluaran/page,_N_T_/pengeluaran"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/pengeluaran/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 160,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/59d28467cf62a9435acd556ae992499dbceacc639b4f39e38d7631c04db4a0e1/$/pengeluaran",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/pengeluaran/page"
+    },
+    "isFallback": false
+  }
+}
